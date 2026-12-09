@@ -11,10 +11,10 @@ animations, with CPU and native Metal rendering.
 - [Slash](https://github.com/slayer-engine/slash) brings scene work, code checks and local model-assisted workflows to the terminal.
 - [Manufactory](https://github.com/slayer-engine/manufactory) makes procedural objects and scenery from recipes.
 - [Ninjafilm](https://github.com/slayer-engine/ninjafilm) develops rendered light using photographic film stocks.
-- [Omnipositor](https://github.com/slayer-engine/omnipositor) combines rendered scene and light-transport passes.
+- [Omnipositor](https://github.com/slayer-engine/omnipositor) composites stills into video at high performance, without a separate step.
 - [Grissom](https://github.com/slayer-engine/grissom) opens a native view of the sky and Earth.
 - [Azazel](https://github.com/slayer-engine/azazel) queues and runs Slayer renders on a shared machine.
-- [Local models](https://github.com/slayer-engine/local-models) support scene authoring and checked edits.
+- [Local models](https://github.com/slayer-engine/local-models) are fine-tuned for Slayer.
 - [Assets](https://github.com/slayer-engine/assets) holds resources for building Slayer worlds.
 
 The new component repositories are being prepared. Explore the
