@@ -47,6 +47,7 @@ The quickest way in is [Takin](https://github.com/slayer-engine/takin). Give you
 ## The Slayer family
 
 - [Slayer](https://github.com/slayer-engine/slayer) is the studio. It builds the scene, follows the light and makes the picture.
+- [Scrith](https://github.com/slayer-engine/scrith) is the fundament. Shape, material, physics and light, for all the rest to stand on.
 - [Takin](https://github.com/slayer-engine/takin) builds all of it from nothing, in a folder on your machine, while you do something else.
 - [Manufactory](https://github.com/slayer-engine/manufactory) makes the things in a scene, from trees to towns.
 - [Assets](https://github.com/slayer-engine/assets) is the prop store: scenes, models and rigs that are ready to use.
@@ -56,6 +57,5 @@ The quickest way in is [Takin](https://github.com/slayer-engine/takin). Give you
 - [Slash](https://github.com/slayer-engine/slash) is all of it, from a terminal.
 - [Azazel](https://github.com/slayer-engine/azazel) is the queue, for when everybody wants to draw at once.
 - [Local models](https://github.com/slayer-engine/local-models) are small ones, taught to use Slayer on your own machine. The published ones are on [Hugging Face](https://huggingface.co/janemf).
-- [Scrith](https://github.com/slayer-engine/scrith) is the fundament. Shape, material, physics and light, for all the rest to stand on.
 
 ![say it. shoot it. keep it.](closing.png)
