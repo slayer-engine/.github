@@ -1,4 +1,4 @@
-![slayer: a film studio made of words.](banner.png)
+![slayer: a film studio made of words.](https://raw.githubusercontent.com/slayer-engine/.github/main/profile/banner.png)
 
 Say what's in the scene. [Slayer](https://github.com/slayer-engine/slayer) builds it, lights it and shoots it.
 
@@ -10,7 +10,7 @@ None of this comes out of an image model. You, or an agent you're talking to, wr
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://youtu.be/fEnq13SDtCU"><img src="front/architeuthis.jpg" alt="A dolphin leaps ahead of a racing yacht, with the sun going down behind them."></a><br>▶ <b><a href="https://youtu.be/fEnq13SDtCU">Architeuthis</a></b><br>Two dogs, a captain and a very large submarine, on their way home. Modeled, designed and rendered in Slayer, all of it.</td>
+<td width="50%" valign="top"><a href="https://youtu.be/fEnq13SDtCU"><img src="https://raw.githubusercontent.com/slayer-engine/.github/main/profile/front/architeuthis.jpg" alt="A dolphin leaps ahead of a racing yacht, with the sun going down behind them."></a><br>▶ <b><a href="https://youtu.be/fEnq13SDtCU">Architeuthis</a></b><br>Two dogs, a captain and a very large submarine, on their way home. Modeled, designed and rendered in Slayer, all of it.</td>
 <td width="50%" valign="top"><a href="https://youtu.be/YtIAWfbQoYk"><img src="https://img.youtube.com/vi/YtIAWfbQoYk/maxresdefault.jpg" alt="A black hole in a whirl of gold and violet light, with a white jet from each pole."></a><br>▶ <b><a href="https://youtu.be/YtIAWfbQoYk">Episode 1: The Story of Miami</a></b><br>How an effects library turned into a ray tracer.</td>
 </tr>
 </table>
@@ -19,20 +19,20 @@ None of this comes out of an image model. You, or an agent you're talking to, wr
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="front/ornithopter.jpg" alt="An ornithopter in the shape of a beetle, its wing cases up and its wings of stained glass spread, against a sunset."><br>An ornithopter, after a beetle. The wings are stained glass.</td>
-<td width="50%" valign="top"><img src="front/submarine.jpg" alt="A long, rusted submarine of trusses and tanks under green water, two beams of light reaching down to the stones."><br>The submarine, looking for something she dropped.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/slayer-engine/.github/main/profile/front/ornithopter.jpg" alt="An ornithopter in the shape of a beetle, its wing cases up and its wings of stained glass spread, against a sunset."><br>An ornithopter, after a beetle. The wings are stained glass.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/slayer-engine/.github/main/profile/front/submarine.jpg" alt="A long, rusted submarine of trusses and tanks under green water, two beams of light reaching down to the stones."><br>The submarine, looking for something she dropped.</td>
 </tr>
 <tr>
-<td valign="top"><img src="front/warg.jpg" alt="The head and shoulders of a huge shaggy wolf with a torn ear and a scar over his eye, snarling."><br>A warg, before breakfast.</td>
-<td valign="top"><img src="front/toadstools.jpg" alt="Red and white fly agarics standing in deep green moss."><br>Fly agarics. The moss is all there too, stalk by stalk.</td>
+<td valign="top"><img src="https://raw.githubusercontent.com/slayer-engine/.github/main/profile/front/warg.jpg" alt="The head and shoulders of a huge shaggy wolf with a torn ear and a scar over his eye, snarling."><br>A warg, before breakfast.</td>
+<td valign="top"><img src="https://raw.githubusercontent.com/slayer-engine/.github/main/profile/front/toadstools.jpg" alt="Red and white fly agarics standing in deep green moss."><br>Fly agarics. The moss is all there too, stalk by stalk.</td>
 </tr>
 <tr>
-<td valign="top"><img src="front/lift.jpg" alt="Two dogs with purple collars standing side by side in a panelled lift, looking out."><br>Going up.</td>
-<td valign="top"><img src="front/command-deck.jpg" alt="A round window of brass ribs behind a captain's chair, seen past a thick pressure door."><br>The command deck, with nobody on watch.</td>
+<td valign="top"><img src="https://raw.githubusercontent.com/slayer-engine/.github/main/profile/front/lift.jpg" alt="Two dogs with purple collars standing side by side in a panelled lift, looking out."><br>Going up.</td>
+<td valign="top"><img src="https://raw.githubusercontent.com/slayer-engine/.github/main/profile/front/command-deck.jpg" alt="A round window of brass ribs behind a captain's chair, seen past a thick pressure door."><br>The command deck, with nobody on watch.</td>
 </tr>
 <tr>
-<td valign="top"><img src="front/city-of-signs.jpg" alt="A city at night, towers with lit windows and signs for sake and cold beer."><br>Ten thousand people live here.</td>
-<td valign="top"><img src="front/city-of-fire.jpg" alt="A walled black city round a great tower, with rivers of lava running past it."><br>And here. The same planner laid out both. This one has a much worse landlord.</td>
+<td valign="top"><img src="https://raw.githubusercontent.com/slayer-engine/.github/main/profile/front/city-of-signs.jpg" alt="A city at night, towers with lit windows and signs for sake and cold beer."><br>Ten thousand people live here.</td>
+<td valign="top"><img src="https://raw.githubusercontent.com/slayer-engine/.github/main/profile/front/city-of-fire.jpg" alt="A walled black city round a great tower, with rivers of lava running past it."><br>And here. The same planner laid out both. This one has a much worse landlord.</td>
 </tr>
 </table>
 
@@ -58,4 +58,4 @@ The quickest way in is [Takin](https://github.com/slayer-engine/takin). Give you
 - [Azazel](https://github.com/slayer-engine/azazel) is the queue, for when everybody wants to draw at once.
 - [Local models](https://github.com/slayer-engine/local-models) are small ones, taught to use Slayer on your own machine. The published ones are on [Hugging Face](https://huggingface.co/janemf).
 
-![say it. shoot it. keep it.](closing.png)
+![say it. shoot it. keep it.](https://raw.githubusercontent.com/slayer-engine/.github/main/profile/closing.png)
