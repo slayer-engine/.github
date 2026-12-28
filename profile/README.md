@@ -42,9 +42,12 @@ Slayer has been *Metal-first* from the start. It's written to run on your Mac.
 
 It's also built *agent-first*, for large, remote, frontier models like Claude and Codex, and for local, fine-tuned models such as Qwen. You can ask it to show you the *taxa* of its assets and API, and what it answers is what you can put in a scene. [The agents' guide](https://github.com/slayer-engine/slayer/blob/main/AGENTS.md) is where to point yours.
 
+The quickest way in is [Takin](https://github.com/slayer-engine/takin). Give your agent an empty folder and point it there. It fetches every part of Slayer, builds them all from scratch and draws a first picture, and nobody has to mind it.
+
 ## The Slayer family
 
 - [Slayer](https://github.com/slayer-engine/slayer) is the studio. It builds the scene, follows the light and makes the picture.
+- [Takin](https://github.com/slayer-engine/takin) builds all of it from nothing, in a folder on your machine, while you do something else.
 - [Manufactory](https://github.com/slayer-engine/manufactory) makes the things in a scene, from trees to towns.
 - [Assets](https://github.com/slayer-engine/assets) is the prop store: scenes, models and rigs that are ready to use.
 - [Ninjafilm](https://github.com/slayer-engine/ninjafilm) is the film stock and the darkroom.
