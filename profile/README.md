@@ -1,35 +1,58 @@
-![Slayer — a renderer for your universe.](banner.png)
+![slayer: a film studio made of words.](banner.png)
 
-Slayer is a renderer and ray tracer written in Go. It provides
-scene construction, materials, file interchange, scientifically accurate light (all spectra) tracing, 
-numerous optimization methods, atmosphere, scattering and opacity, and so on -- which can then be rendered into 
-stills (raw, png) and animations via several paths (gifs, mp4) and formats (such as 'portrait' for youtube shorts, imax and 4k settings, film grain like 8mm, etc).
+Say what's in the scene. [Slayer](https://github.com/slayer-engine/slayer) builds it, lights it and shoots it.
+
+Ask for a wolf and you get bones, muscle, a coat and a walk, and from then on "wolf" is a word you can use. Put him in a meadow. Put him outside a burning gate at night. The city from one film is where the next one starts.
+
+None of this comes out of an image model. You, or an agent you're talking to, write down what's there, in a file you can read and change. Slayer works out the light, ray by ray, and the same file gives you the same picture every time.
+
+## Films
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://youtu.be/fEnq13SDtCU"><img src="front/architeuthis.jpg" alt="A dolphin leaps ahead of a racing yacht, with the sun going down behind them."></a><br>▶ <b><a href="https://youtu.be/fEnq13SDtCU">Architeuthis</a></b><br>Two dogs, a captain and a very large submarine, on their way home. Modeled, designed and rendered in Slayer, all of it.</td>
+<td width="50%" valign="top"><a href="https://youtu.be/YtIAWfbQoYk"><img src="https://img.youtube.com/vi/YtIAWfbQoYk/maxresdefault.jpg" alt="A black hole in a whirl of gold and violet light, with a white jet from each pole."></a><br>▶ <b><a href="https://youtu.be/YtIAWfbQoYk">Episode 1: The Story of Miami</a></b><br>How an effects library turned into a ray tracer.</td>
+</tr>
+</table>
+
+## Stills
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="front/ornithopter.jpg" alt="An ornithopter in the shape of a beetle, its wing cases up and its wings of stained glass spread, against a sunset."><br>An ornithopter, after a beetle. The wings are stained glass.</td>
+<td width="50%" valign="top"><img src="front/submarine.jpg" alt="A long, rusted submarine of trusses and tanks under green water, two beams of light reaching down to the stones."><br>The submarine, looking for something she dropped.</td>
+</tr>
+<tr>
+<td valign="top"><img src="front/warg.jpg" alt="The head and shoulders of a huge shaggy wolf with a torn ear and a scar over his eye, snarling."><br>A warg, before breakfast.</td>
+<td valign="top"><img src="front/toadstools.jpg" alt="Red and white fly agarics standing in deep green moss."><br>Fly agarics. The moss is all there too, stalk by stalk.</td>
+</tr>
+<tr>
+<td valign="top"><img src="front/lift.jpg" alt="Two dogs with purple collars standing side by side in a panelled lift, looking out."><br>Going up.</td>
+<td valign="top"><img src="front/command-deck.jpg" alt="A round window of brass ribs behind a captain's chair, seen past a thick pressure door."><br>The command deck, with nobody on watch.</td>
+</tr>
+<tr>
+<td valign="top"><img src="front/city-of-signs.jpg" alt="A city at night, towers with lit windows and signs for sake and cold beer."><br>Ten thousand people live here.</td>
+<td valign="top"><img src="front/city-of-fire.jpg" alt="A walled black city round a great tower, with rivers of lava running past it."><br>And here. The same planner laid out both. This one has a much worse landlord.</td>
+</tr>
+</table>
+
+## How it's built
 
 Slayer has been *Metal-first* from the start. It's written to run on your Mac.
 
-Slayer is also built *agent-first.* It has substantial assist for agent interaction (although it is not 'generative' in the traditional sense of the term), both for large, remote, frontier models like Claude and Codex, but also for local, fine-tuned models such as Qwen.
-
-Lastly, Slayer is a bit of a post-modern rendering kit. It exposes `slash` and `rash` so that you can render directly in the shell, in your terminal. It is designed to be controlled via natural language and with `--long-options`. You can ask it to show you the *taxa* of its assets and API. This may seem baroque to novice users or users who are not familiar with Unix or who are used to things like Unity or Godot. But this is Slayer being as friendly as possible to users who want to interact with the engine, the guts, of the renderer. A happy coincidence is that exposing everything in this way makes it extremely flexible in the hands of an agent.
-
-> Or think about shell programming, and reductionism. How many times have we heard the mantra that a program should do one thing and do it well?
-> 
-> Well…Perl does one thing, and does it well. What it does well is to integrate all its features into one language. More importantly, it does this without making them all look like each other. Ducts shouldn’t look like girders, and girders shouldn’t look like ducts. Neither of those should look like water pipes, and it’s really important that water pipes not look like sewer pipes. Or smell like sewer pipes. Modernism says that we should make all these things look the same (and preferably invisible). Postmodernism says it’s okay for them to stick out, and to look different, because a duct ought to look like a duct, and a sewer pipe ought to look like a sewer pipe, and hammer ought to look like a hammer, and a telephone ought to look like either a telephone, or a Star Trek communicator. Things that are different should look different.
-> 
-> You’ve all heard the saying: If all you have is a hammer, everything starts to look like a nail. That’s actually a Modernistic saying. The postmodern version is: If all you have is duct tape, everything starts to look like a duct. Right. When’s the last time you used duct tape on a duct?
->
-> -- Larry Wall, 9 May 1999 *[Perl, the First Post-modern Programming Language](https://www.perl.com/pub/1999/03/pm.html/)*
+It's also built *agent-first*, for large, remote, frontier models like Claude and Codex, and for local, fine-tuned models such as Qwen. You can ask it to show you the *taxa* of its assets and API, and what it answers is what you can put in a scene. [The agents' guide](https://github.com/slayer-engine/slayer/blob/main/AGENTS.md) is where to point yours.
 
 ## The Slayer family
 
-- [Slayer](https://github.com/slayer-engine/slayer) follows light through procedural worlds and astronomical scenes.
-- [Ferruccio](https://github.com/slayer-engine/ferruccio) opens, arranges and renders scenes on macOS.
-- [Slash](https://github.com/slayer-engine/slash) brings scene work, code checks and local model-assisted workflows to the terminal.
-- [Manufactory](https://github.com/slayer-engine/manufactory) makes procedural objects and scenery from recipes.
-- [Ninjafilm](https://github.com/slayer-engine/ninjafilm) develops rendered light using photographic film stocks.
-- [Omnipositor](https://github.com/slayer-engine/omnipositor) composites stills into video at high performance, without a separate step.
-- [Grissom](https://github.com/slayer-engine/grissom) is Slayer's astronomy tool for exploring the sky from the Earth.
-- [Azazel](https://github.com/slayer-engine/azazel) is the render queue for Slayer.
-- [Local models](https://github.com/slayer-engine/local-models) are fine-tuned for Slayer.
-- [Assets](https://github.com/slayer-engine/assets) are objects and assemblies which have been created within and for Slayer.
+- [Slayer](https://github.com/slayer-engine/slayer) is the studio. It builds the scene, follows the light and makes the picture.
+- [Manufactory](https://github.com/slayer-engine/manufactory) makes the things in a scene, from trees to towns.
+- [Assets](https://github.com/slayer-engine/assets) is the prop store: scenes, models and rigs that are ready to use.
+- [Ninjafilm](https://github.com/slayer-engine/ninjafilm) is the film stock and the darkroom.
+- [Omnipositor](https://github.com/slayer-engine/omnipositor) puts the stills together into a film, without a separate step.
+- [Grissom](https://github.com/slayer-engine/grissom) is Slayer's astronomy tool, for exploring the sky from the Earth.
+- [Slash](https://github.com/slayer-engine/slash) is all of it, from a terminal.
+- [Azazel](https://github.com/slayer-engine/azazel) is the queue, for when everybody wants to draw at once.
+- [Local models](https://github.com/slayer-engine/local-models) are small ones, taught to use Slayer on your own machine. The published ones are on [Hugging Face](https://huggingface.co/janemf).
+- [Scrith](https://github.com/slayer-engine/scrith) is the fundament. Shape, material, physics and light, for all the rest to stand on.
 
-Slayer's published, fine-tuned models are on [Hugging Face](https://huggingface.co/janemf).
+![say it. shoot it. keep it.](closing.png)
