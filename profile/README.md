@@ -10,7 +10,10 @@ None of this comes out of an image model. You, or an agent you're talking to, wr
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://youtu.be/fEnq13SDtCU"><img src="https://raw.githubusercontent.com/slayer-engine/.github/main/profile/front/architeuthis.jpg" alt="A dolphin leaps ahead of a racing yacht, with the sun going down behind them."></a><br>▶ <b><a href="https://youtu.be/fEnq13SDtCU">Architeuthis</a></b><br>Two dogs, a captain and a very large submarine, on their way home. Modeled, designed and rendered in Slayer, all of it.</td>
+<td colspan="2" valign="top"><a href="https://youtu.be/fEnq13SDtCU"><img src="https://raw.githubusercontent.com/slayer-engine/.github/main/profile/front/architeuthis.jpg" alt="A dolphin leaps ahead of a racing yacht, with the sun going down behind them."></a><br>▶ <b><a href="https://youtu.be/fEnq13SDtCU">Architeuthis</a></b><br>Two dogs, a captain and a very large submarine, on their way home. Modeled, designed and rendered in Slayer, all of it.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://youtu.be/Vep1mq3oPcw"><img src="https://raw.githubusercontent.com/slayer-engine/.github/main/profile/front/moon-lake.jpg" alt="Green lasers cross above a dark lake at night, between columns of fire, with black fir trees on either side."></a><br>▶ <b><a href="https://youtu.be/Vep1mq3oPcw">Moon Lake</a></b><br>The first one with a proper set. The moon is a lamp, the lasers play along with the music, and it's where our rigging began.</td>
 <td width="50%" valign="top"><a href="https://youtu.be/YtIAWfbQoYk"><img src="https://img.youtube.com/vi/YtIAWfbQoYk/maxresdefault.jpg" alt="A black hole in a whirl of gold and violet light, with a white jet from each pole."></a><br>▶ <b><a href="https://youtu.be/YtIAWfbQoYk">Episode 1: The Story of Miami</a></b><br>How an effects library turned into a ray tracer.</td>
 </tr>
 </table>
