@@ -56,6 +56,7 @@ The quickest way in is [Takin](https://github.com/slayer-engine/takin). Give you
 - [Assets](https://github.com/slayer-engine/assets) is the prop store: scenes, models and rigs that are ready to use.
 - [Ninjafilm](https://github.com/slayer-engine/ninjafilm) is the film stock and the darkroom.
 - [Omnipositor](https://github.com/slayer-engine/omnipositor) puts the stills together into a film, without a separate step.
+- [Ton Lōc](https://github.com/slayer-engine/tonloc) is the podcast engine: narration, cards, captions and conformed cuts, without a bespoke pipeline for each episode.
 - [Grissom](https://github.com/slayer-engine/grissom) is Slayer's astronomy tool, for exploring the sky from the Earth.
 - [Slash](https://github.com/slayer-engine/slash) is all of it, from a terminal.
 - [Azazel](https://github.com/slayer-engine/azazel) is the queue, for when everybody wants to draw at once.
